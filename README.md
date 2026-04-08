@@ -1,9 +1,9 @@
-# Laboratorio 3 - Diseño de Móviles I
+# Laboratorio 2.1 - Diseño de Móviles I
 
 ## Información del Curso
 *   **Curso:** Diseño de Aplicaciones Móviles I
 *   **Ciclo:** I Ciclo 2026
-*   **Laboratorio:** N° 3
+*   **Laboratorio:** N° 2.1
 
 ## Descripción del Proyecto
 Este proyecto consiste en una aplicación Android desarrollada en Java que implementa un flujo básico de navegación entre múltiples pantallas (Activities). La aplicación simula un sistema de acceso y gestión de perfil de usuario.
